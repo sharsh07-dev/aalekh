@@ -1,0 +1,15 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vercel/
+
+# OS & editor artifacts
+.DS_Store
+*.log
+.env
+.env.local
+.env.*.local
+
+# Raw duplicate uploads already organized into public/assets/
+WhatsApp Image *.jpeg
+Portfolio aalekh bothara.pdf
