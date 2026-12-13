@@ -13,3 +13,4 @@ dist/
 # Raw duplicate uploads already organized into public/assets/
 WhatsApp Image *.jpeg
 Portfolio aalekh bothara.pdf
+.vercel

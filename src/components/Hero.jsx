@@ -136,7 +136,7 @@ export default function Hero() {
                       {DESIGNER_PROFILE.name}
                     </div>
                     <div className="text-[11px] text-[#5C5A55]">
-                      Digital Dept. Executive &amp; Designer
+                      Founder — GRAPHkar Creative Design Studio
                     </div>
                   </div>
                   <span className="px-2.5 py-1 rounded-full bg-[#E8AD14]/20 text-[#121211] text-[10px] font-bold tracking-[0.12em] uppercase">

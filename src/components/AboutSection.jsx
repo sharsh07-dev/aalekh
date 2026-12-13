@@ -34,7 +34,9 @@ export default function AboutSection() {
                   <p className="font-display font-bold text-sm text-[#121211]">
                     {DESIGNER_PROFILE.fullName}
                   </p>
-                  <p className="text-xs text-[#5C5A55]">Self-Taught Graphic Designer · Mumbai</p>
+                  <p className="text-xs text-[#5C5A55]">
+                    Founder — GRAPHkar Creative Design Studio · Mumbai
+                  </p>
                 </div>
                 <img
                   src="/assets/brand/logo-light.jpg"

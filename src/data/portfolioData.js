@@ -15,10 +15,10 @@ export const DESIGNER_PROFILE = {
   year: "2026",
   headline: "Visual stories engineered to stop the scroll.",
   subheadline:
-    "Self-taught Graphic Designer in Mumbai crafting high-converting social media posts, bilingual regional campaigns, and click-worthy creator thumbnails.",
+    "Founder — GRAPHkar Creative Design Studio in Mumbai, crafting high-converting social media posts, bilingual regional campaigns, and click-worthy creator thumbnails.",
   about: {
     intro:
-      "I’m a self-taught Graphic Designer with 2 years of hands-on experience specializing in social media design and digital brand communication. Over the last two years, I’ve collaborated with 150+ clients and delivered 500+ creative designs across FMCG, hospitality, real estate, healthcare, education, and creator media.",
+      "I’m Aalekh Bothara, Founder — GRAPHkar Creative Design Studio, with 2 years of hands-on experience specializing in social media design and digital brand communication. Over the last two years, I’ve collaborated with 150+ clients and delivered 500+ creative designs across FMCG, hospitality, real estate, healthcare, education, and creator media.",
     philosophy:
       "Great visual communication balances immediate attention with effortless clarity. Whether designing a bilingual Marathi-English campaign for a local business or a high-contrast YouTube thumbnail, every hierarchy choice, cutout, and color contrast is built to make the brand’s message unmistakable in under a second.",
     approach:
@@ -32,12 +32,20 @@ export const DESIGNER_PROFILE = {
     ],
   },
   metrics: [
-    { value: "2+ Yrs", label: "Self-Taught Design Practice" },
+    { value: "2+ Yrs", label: "GRAPHkar Studio Practice" },
     { value: "150+", label: "Clients Collaborated With" },
     { value: "500+", label: "Creative Designs Delivered" },
     { value: "3", label: "Working Languages (EN / HI / MR)" },
   ],
   experience: [
+    {
+      period: "Ongoing · 2+ Years",
+      organization: "GRAPHkar Creative Design Studio",
+      role: "Founder",
+      summary:
+        "Leading independent creative direction, social media campaigns, bilingual regional brand creatives, and YouTube thumbnail packaging across 150+ clients and 500+ delivered designs.",
+      status: "Current",
+    },
     {
       period: "Sept 2025 — Present",
       organization: "Nirmal Youth Foundation (NGO)",
